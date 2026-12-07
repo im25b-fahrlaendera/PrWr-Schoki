@@ -1,0 +1,193 @@
+
+/* Allgemeines Design */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f6f3;
+    color: #302521;
+    line-height: 1.6;
+}
+
+main {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+/* Zeitleiste */
+
+#zeitleiste ol {
+    list-style: none;
+    position: relative;
+    margin: 40px 0;
+    padding: 0 0 0 52px;
+}
+
+/* Durchgehende rote Linie */
+
+#zeitleiste ol::before {
+    content: "";
+    position: absolute;
+    top: 20px;
+    bottom: 30px;
+    left: 16px;
+    width: 4px;
+    background-color: #b92b31;
+    border-radius: 4px;
+}
+
+/* Einzelne Ereignisse */
+
+#zeitleiste li {
+    position: relative;
+    background-color: white;
+    padding: 20px 25px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Rote Punkte auf dem Zeitstrahl */
+
+#zeitleiste li::before {
+    content: "";
+    position: absolute;
+    left: -48px;
+    top: 22px;
+
+    width: 16px;
+    height: 16px;
+    border: 4px solid white;
+    border-radius: 50%;
+
+    background-color: #b92b31;
+    box-shadow: 0 0 0 2px #b92b31;
+}
+
+/* Überschriften der Ereignisse */
+
+#zeitleiste h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+/* Jahreszahlen */
+
+#zeitleiste time {
+    display: inline-block;
+    background-color: #b92b31;
+    color: white;
+
+    padding: 4px 12px;
+    border-radius: 6px;
+    margin-right: 8px;
+
+    font-weight: bold;
+}
+
+/* Beschreibungstexte */
+
+#zeitleiste li p {
+    margin: 0;
+    color: #514844;
+}
+
+/* Responsive Darstellung */
+
+@media (max-width: 600px) {
+    #zeitleiste ol {
+        padding-left: 40px;
+    }
+
+    #zeitleiste ol::before {
+        left: 12px;
+    }
+
+    #zeitleiste li::before {
+        left: -40px;
+    }
+
+    #zeitleiste li {
+        padding: 15px;
+    }
+}
+
+/* Aufklappbare Zusatztexte der Zeitleiste */
+
+#zeitleiste li.timeline-ready {
+    cursor: pointer;
+    transition: background-color 250ms ease, box-shadow 250ms ease;
+}
+
+#zeitleiste li.timeline-ready.is-open {
+    background-color: #fffdf9;
+    box-shadow: 0 8px 24px rgba(48, 37, 33, 0.14);
+}
+
+#zeitleiste .timeline-toggle {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    width: 100%;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+}
+
+#zeitleiste .timeline-toggle-label {
+    flex: 1;
+    min-width: 0;
+}
+
+#zeitleiste .timeline-icon {
+    flex: 0 0 24px;
+    color: #b92b31;
+    font-size: 26px;
+    line-height: 1.3;
+    text-align: center;
+}
+
+#zeitleiste .timeline-toggle:focus-visible {
+    outline: 2px solid #b92b31;
+    outline-offset: 6px;
+    border-radius: 4px;
+}
+
+#zeitleiste .timeline-extra-inner {
+    min-height: 0;
+    overflow: hidden;
+}
+
+#zeitleiste .timeline-extra-inner > :first-child {
+    margin-top: 14px;
+}
+
+#zeitleiste .timeline-extra-inner > * + * {
+    margin-top: 12px;
+}
+
+/* Ohne JavaScript bleiben die Zusatztexte lesbar. */
+#zeitleiste li.timeline-ready .timeline-extra {
+    display: grid;
+    grid-template-rows: 0fr;
+    opacity: 0;
+    transition: grid-template-rows 250ms ease, opacity 250ms ease;
+}
+
+#zeitleiste li.timeline-ready.is-open .timeline-extra {
+    grid-template-rows: 1fr;
+    opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #zeitleiste li.timeline-ready,
+    #zeitleiste li.timeline-ready .timeline-extra {
+        transition: none;
+    }
+}

@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Vergleich | Schweizer Schokolade</title>
   <script src="Compare.js" defer></script>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="site-pages.css">
+  <link rel="stylesheet" href="compare-page.css">
 </head>
 <body>
 <header>
@@ -24,7 +27,7 @@
 <main>
   <h1>Die Firmen im Vergleich</h1>
   <p>Vergleichen Sie bestimmte Aspekte der grossen Schokoladenfirmen der Schweiz und finden Sie heraus, welche für Sie die beste ist.</p>
-  <section>
+  <section class="comparison-controls">
     <label for="selection">verglichene Sache</label>
     <select id="selection" name="selection">
       <option value="" disabled selected>Bitte wählen...</option>
@@ -37,22 +40,28 @@
       <option value="marketing">Marketing</option>
     </select>
   </section>
-  <section>
-    <div id="compare-cailler">
+  <section class="comparison-grid" aria-label="Vergleich der drei Firmen">
+    <div id="compare-cailler" class="comparison-card">
       <h2>Cailler</h2>
       <p></p>
     </div>
 
-    <div id="compare-lindt">
+    <div id="compare-lindt" class="comparison-card">
       <h2>Lindt</h2>
       <p></p>
     </div>
 
-    <div id="compare-toblerone">
+    <div id="compare-toblerone" class="comparison-card">
       <h2>Toblerone</h2>
       <p></p>
     </div>
   </section>
 </main>
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p>Ein Schulprojekt über die Geschichte von Lindt, Toblerone und Cailler.</p>
+            <a href="#inhalt">Nach oben <span aria-hidden="true">↑</span></a>
+        </div>
+    </footer>
 </body>
 </html>

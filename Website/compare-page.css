@@ -1,0 +1,87 @@
+/* Die neue Vergleichsseite verwendet dieselben Farben wie Home. */
+body.overview-page.compare-page main {
+    padding-top: 60px;
+    padding-bottom: 64px;
+}
+
+body.overview-page.compare-page h1 {
+    margin-bottom: 24px;
+}
+
+body.overview-page.compare-page main > p {
+    max-width: 74ch;
+    color: var(--page-muted);
+}
+
+body.overview-page.compare-page .comparison-controls {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin: 32px 0;
+    padding: 24px;
+    border: 1px solid var(--page-line);
+    border-radius: 10px;
+    background: var(--page-paper);
+}
+
+body.overview-page.compare-page .comparison-controls label {
+    font-weight: 600;
+}
+
+body.overview-page.compare-page select {
+    max-width: 100%;
+    min-height: 48px;
+    padding: 10px 14px;
+    border: 1px solid var(--page-line);
+    border-radius: 6px;
+    background: var(--page-paper);
+    color: var(--page-cocoa);
+    font: inherit;
+}
+
+body.overview-page.compare-page select:focus-visible {
+    outline: 3px solid var(--page-red);
+    outline-offset: 3px;
+}
+
+body.overview-page.compare-page .comparison-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+body.overview-page.compare-page .comparison-card {
+    min-width: 0;
+    padding: 28px;
+    border: 1px solid var(--page-line);
+    border-top: 3px solid var(--page-gold);
+    border-radius: 10px;
+    background: var(--page-paper);
+}
+
+body.overview-page.compare-page .comparison-card h2 {
+    margin-bottom: 20px;
+    font-size: 2rem;
+}
+
+body.overview-page.compare-page .comparison-card p {
+    color: var(--page-muted);
+}
+
+@media (max-width: 760px) {
+    body.overview-page.compare-page .comparison-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    body.overview-page.compare-page .comparison-controls {
+        align-items: stretch;
+        flex-direction: column;
+        padding: 20px;
+    }
+    body.overview-page.compare-page .comparison-card {
+        padding: 22px;
+    }
+}

@@ -1,10 +1,13 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="de-CH">
 <head>
     <meta charset="UTF-8">
-    <title>Lindt</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Lindt | Schweizer Schokolade im Vergleich</title>
     <link rel="stylesheet" href="../style.css">
-    <script src="../Compare.js"></script>
+    <link rel="stylesheet" href="../site-pages.css">
+    <link rel="stylesheet" href="../brand-pages.css">
+    <script src="../timeline.js" defer></script>
 </head>
 <body>
 <header>
@@ -54,7 +57,7 @@
             <span>Das Unternehmen nimmt seinen bis heute gültigen Namen Chocoladefabriken Lindt & Sprüngli AG an.</span>
         </article>
     </section>
-    <section class="innovation-products">
+    <section class="innovation-products content-section" id="innovation-produkte">
         <article class="innovation">
             <h2>Innovation</h2>
             <span>
@@ -70,18 +73,18 @@
             <span>Die bekanntesten Bestseller von Lindt sind die Lindor-Kugeln (über eine Milliarde Stück jährlich, davon mehr als die Hälfte die klassische Milch-Sorte) mit ihrer knackigen Schale und schmelzenden Füllung sowie die hauchdünnen Exellence-Tafeln, die durch ihre Form Aromen – besonders bei hochprozentigen Edelbitter- und Gewürzsorten – optimal entfalten.</span>
         </article>
     </section>
-    <section class="import-export">
-        <h2>Lieferanten</h2>
+    <section class="import-export content-section" id="lieferkette">
+        <h2 id="lieferkette-titel">Lieferanten</h2>
         <article class="transporters">
-            Statt anonymer Börsenkäufe setzt Lindt auf langfristige Direktverträge mit geprüften Lieferanten, die strenge Qualitäts- und Nachhaltigkeitsstandards erfüllen müssen. Nach der ersten Aufbereitung im Ursprungsland werden die Rohstoffe per Containerschiff zu europäischen Häfen und weiter per Lkw oder Zug in die Zentrallager transportiert, wo jede Lieferung im Labor genau geprüft wird.
+            <p>Statt anonymer Börsenkäufe setzt Lindt auf langfristige Direktverträge mit geprüften Lieferanten, die strenge Qualitäts- und Nachhaltigkeitsstandards erfüllen müssen. Nach der ersten Aufbereitung im Ursprungsland werden die Rohstoffe per Containerschiff zu europäischen Häfen und weiter per Lkw oder Zug in die Zentrallager transportiert, wo jede Lieferung im Labor genau geprüft wird.</p>
         </article>
         <article class="farmes">
             <h2>Anschaffung Zutaten</h2>
             <span>Der Kakao von Lindt stammt von über 100.000 Kleinbauernfamilien aus sieben tropischen Ländern (vor allem Ghana und der Elfenbeinküste), die durch das Farming Program und die Rainforest Alliance gezielt gefördert und geschult werden. In der Produktion setzt Lindt fast vollständig auf das Bean-to-Bar-Prinzip: In zwölf eigenen Fabriken in Europa und den USA übernehmen über 15.000 Mitarbeitende und speziell ausgebildete Maîtres Chocolatiers die gesamte Herstellung – vom Rösten der Bohnen bis zur fertigen Tafel.</span>
         </article>
     </section>
-    <section class="presence">
-        <h2>Marktpräsenz</h2>
+    <section class="presence content-section" id="marktpraesenz">
+        <h2 id="marktpraesenz-titel">Marktpräsenz</h2>
         <article class="customers">
             <h3>Kundenbild</h3>
             <span>Lindt positioniert sich als „erschwinglicher Luxus“ und setzt stark auf emotionale Bindung sowie Vertrauen. Während die Werbung durch die Maîtres Chocolatiers handwerkliche Perfektion vermittelt, schafft das Unternehmen durch über 500 eigene Boutiquen, Outlets und das interaktive Lindt Home of Chocolate in Kilchberg direkte Berührungspunkte. Abgerundet wird die Kundenbindung durch digitale Kanäle, exklusive Club-Programme und saisonale Geschenkartikel für Anlässe wie Weihnachten und Ostern.</span>
@@ -95,8 +98,33 @@
             </span>
         </article>
     </section>
-</main>
-<footer>
-</footer>
+    <section id="quellen" aria-labelledby="quellen-titel" class="content-section">
+        <h2 id="quellen-titel">Quellen zu den ergänzten Einträgen</h2>
+        <ul>
+            <li id="quelle-lindt-geschichte">
+                <a href="https://www.lindt-spruengli.com/company/history/">Lindt &amp; Sprüngli: Unternehmensgeschichte</a>. Belege für 1949, 1952, 1986, 1998, 2008 und 2014.
+            </li>
+            <li id="quelle-lindt-home">
+                <a href="https://www.lindt-home-of-chocolate.com/en/press/lindt-home-of-chocolate-grand-opening/">Lindt Home of Chocolate: Eröffnung im September 2020</a>. Medienmitteilung vom 10. September 2020.
+            </li>
+            <li id="quelle-lindt-jubilaeum">
+                <a href="https://www.lindt-spruengli.com/investors/integrated-annual-report-2025">Lindt &amp; Sprüngli: Geschäftsbericht 2025</a>. Beleg für das 180-jährige Bestehen.
+            </li>
+            <li id="quelle-lindt-luzern">
+                <a href="https://www.lindt-spruengli.com/media/press-releases-news/manually-entered-articles/neue-lindt-chocolate-experience-beim-falkenplatz-im-herzen-von-luzern/">Lindt &amp; Sprüngli: Neue Lindt Chocolate Experience in Luzern</a>. Medienmitteilung vom 8. September 2026.
+            </li>
+        </ul>
+    </section>
+        <nav class="brand-pagination" aria-label="Weitere Schokoladenmarken">
+            <a class="button-secondary" href="toblerone.html">Toblerone entdecken <span aria-hidden="true">→</span></a>
+            <a class="button-secondary" href="cailler.html">Cailler entdecken <span aria-hidden="true">→</span></a>
+        </nav>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p>Ein Schulprojekt über die Geschichte von Lindt, Toblerone und Cailler.</p>
+            <a href="#inhalt">Nach oben <span aria-hidden="true">↑</span></a>
+        </div>
+    </footer>
 </body>
 </html>
