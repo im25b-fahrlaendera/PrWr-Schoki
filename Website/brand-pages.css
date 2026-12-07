@@ -1,0 +1,433 @@
+/* Firmenseiten: Ergänzungen zum gemeinsamen Home-Design.
+   Die bestehenden Zeitleisten-Funktionen bleiben in style.css/timeline.js. */
+
+body.overview-page.brand-page {
+    --brand-accent: var(--page-gold);
+}
+
+body.overview-page.brand-page.brand-toblerone-page {
+    --brand-accent: #a13c32;
+}
+
+body.overview-page.brand-page.brand-cailler-page {
+    --brand-accent: #594539;
+}
+
+body.overview-page.brand-page .brand-hero {
+    grid-template-columns: 1fr 1fr;
+}
+
+body.overview-page.brand-page .brand-hero h1 {
+    font-size: clamp(3.6rem, 7vw, 6rem);
+}
+
+body.overview-page.brand-page .brand-hero .hero-image img {
+    aspect-ratio: 6 / 5;
+    object-position: 64% center;
+}
+
+body.overview-page.brand-page.brand-lindt-page .brand-hero .hero-image img {
+    object-position: 78% center;
+}
+
+body.overview-page.brand-page.brand-cailler-page .brand-hero .hero-image img {
+    object-position: 52% center;
+}
+
+body.overview-page.brand-page .section-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 0 0 42px;
+    padding: 0 0 24px;
+    border-bottom: 1px solid var(--page-line);
+}
+
+body.overview-page.brand-page .section-nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 42px;
+    padding: 8px 15px;
+    border: 1px solid var(--page-line);
+    border-radius: 6px;
+    background: var(--page-paper);
+    color: var(--page-cocoa);
+    font-size: 0.84rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+body.overview-page.brand-page .section-nav a:hover {
+    border-color: var(--brand-accent);
+    color: var(--page-red);
+}
+
+body.overview-page.brand-page main > section[id] {
+    scroll-margin-top: 24px;
+}
+
+body.overview-page.brand-page #einleitung {
+    border-left-color: var(--brand-accent);
+}
+
+body.overview-page.brand-page #einleitung > h2 {
+    margin-bottom: 22px;
+}
+
+body.overview-page.brand-page #zeitleiste {
+    max-width: 920px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+body.overview-page.brand-page #zeitleiste > h2,
+body.overview-page.brand-page #zeitleiste > .section-heading {
+    margin-bottom: 28px;
+}
+
+body.overview-page.brand-page #zeitleiste ol {
+    margin: 0;
+    padding: 0 0 0 48px;
+}
+
+body.overview-page.brand-page #zeitleiste ol::before {
+    top: 30px;
+    bottom: 30px;
+    left: 13px;
+    width: 2px;
+    border-radius: 2px;
+    background: var(--page-red);
+}
+
+body.overview-page.brand-page #zeitleiste li {
+    min-width: 0;
+    margin-bottom: 22px;
+    padding: 26px 28px;
+    border: 1px solid var(--page-line);
+    border-radius: 10px;
+    background: var(--page-paper);
+    box-shadow: 0 3px 12px rgba(52, 37, 31, 0.04);
+}
+
+body.overview-page.brand-page #zeitleiste li:last-child {
+    margin-bottom: 0;
+}
+
+body.overview-page.brand-page #zeitleiste li::before {
+    top: 30px;
+    left: -44px;
+    width: 18px;
+    height: 18px;
+    border: 3px solid var(--page-cream);
+    border-radius: 50%;
+    background: var(--page-red);
+    box-shadow: 0 0 0 1px var(--page-red);
+}
+
+body.overview-page.brand-page #zeitleiste h3 {
+    margin: 0 0 14px;
+    color: var(--page-cocoa);
+    font-size: 1.15rem;
+    font-weight: 600;
+    line-height: 1.6;
+    letter-spacing: 0;
+}
+
+body.overview-page.brand-page #zeitleiste time {
+    margin-right: 7px;
+    padding: 3px 11px;
+    border-radius: 5px;
+    background: var(--page-red);
+    color: #fff;
+    font-size: 0.92rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+body.overview-page.brand-page #zeitleiste li p {
+    color: var(--page-muted);
+    font-size: 0.96rem;
+    line-height: 1.8;
+}
+
+body.overview-page.brand-page #zeitleiste .timeline-icon {
+    color: var(--page-red);
+}
+
+body.overview-page.brand-page #zeitleiste .timeline-toggle:focus-visible {
+    outline-color: var(--page-red);
+}
+
+body.overview-page.brand-page #zeitleiste li.timeline-ready.is-open {
+    border-color: #cfb69a;
+    background: #fffdf9;
+    box-shadow: 0 10px 26px rgba(52, 37, 31, 0.1);
+}
+
+body.overview-page.brand-page #zeitleiste .timeline-extra-inner > :first-child {
+    margin-top: 18px;
+    padding-top: 16px;
+    border-top: 1px solid var(--page-line);
+}
+
+body.overview-page.brand-page #zusammenfassung {
+    padding: 34px 38px;
+    border: 1px solid var(--page-line);
+    border-left: 4px solid var(--brand-accent);
+    border-radius: 8px;
+    background: var(--page-paper);
+}
+
+body.overview-page.brand-page #zusammenfassung > h2 {
+    margin-bottom: 22px;
+}
+
+body.overview-page.brand-page #zusammenfassung > p {
+    max-width: 88ch;
+    color: var(--page-muted);
+}
+
+body.overview-page.brand-page #zusammenfassung > p + p {
+    margin-top: 14px;
+}
+
+body.overview-page.brand-page .innovation-products,
+body.overview-page.brand-page .import-export {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 24px;
+}
+
+body.overview-page.brand-page .innovation-products > .section-heading,
+body.overview-page.brand-page .import-export > .section-heading,
+body.overview-page.brand-page .import-export > h2 {
+    grid-column: 1 / -1;
+    margin-bottom: 0;
+}
+
+body.overview-page.brand-page .innovation-products > article,
+body.overview-page.brand-page .import-export > article,
+body.overview-page.brand-page .presence > article {
+    min-width: 0;
+    padding: 30px;
+    border: 1px solid var(--page-line);
+    border-radius: 10px;
+    background: var(--page-paper);
+    color: var(--page-muted);
+    font-size: 0.96rem;
+    line-height: 1.85;
+}
+
+body.overview-page.brand-page .innovation-products > article h2,
+body.overview-page.brand-page .import-export > article h2 {
+    margin-bottom: 22px;
+    color: var(--page-cocoa);
+    font-size: 1.8rem;
+}
+
+body.overview-page.brand-page .innovation-products > article h3,
+body.overview-page.brand-page .import-export > article h3,
+body.overview-page.brand-page .presence > article h3 {
+    margin-bottom: 18px;
+    color: var(--page-cocoa);
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+body.overview-page.brand-page .innovation-products > article > span,
+body.overview-page.brand-page .import-export > article > span,
+body.overview-page.brand-page .presence > article > span {
+    display: block;
+    white-space: pre-line;
+}
+
+body.overview-page.brand-page .innovation-products > article > span + span,
+body.overview-page.brand-page .import-export > article > span + span,
+body.overview-page.brand-page .presence > article > span + span,
+body.overview-page.brand-page .innovation-products > article > p + p,
+body.overview-page.brand-page .import-export > article > p + p,
+body.overview-page.brand-page .presence > article > p + p {
+    margin-top: 18px;
+}
+
+body.overview-page.brand-page .presence {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 24px;
+}
+
+body.overview-page.brand-page .presence > h2,
+body.overview-page.brand-page .presence > .section-heading {
+    grid-column: 1 / -1;
+    margin-bottom: 2px;
+}
+
+body.overview-page.brand-page #quellen {
+    padding-top: 34px;
+    border-top: 1px solid var(--page-line);
+}
+
+body.overview-page.brand-page #quellen > h2 {
+    margin-bottom: 26px;
+}
+
+body.overview-page.brand-page #quellen ul {
+    display: grid;
+    gap: 14px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+body.overview-page.brand-page #quellen li {
+    min-width: 0;
+    padding: 20px 24px;
+    border: 1px solid var(--page-line);
+    border-radius: 8px;
+    background: var(--page-paper);
+    color: var(--page-muted);
+    font-size: 0.86rem;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+    scroll-margin-top: 24px;
+}
+
+body.overview-page.brand-page #quellen li:target {
+    border-color: var(--brand-accent);
+    background: #f5ecdf;
+}
+
+body.overview-page.brand-page #quellen a {
+    font-weight: 600;
+}
+
+body.overview-page.brand-page .brand-pagination {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin: 0 0 64px;
+}
+
+body.overview-page.brand-page .brand-pagination a {
+    min-width: 0;
+    padding: 22px 24px;
+    border: 1px solid var(--page-line);
+    border-radius: 8px;
+    background: var(--page-paper);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+body.overview-page.brand-page .brand-pagination a:hover {
+    border-color: var(--brand-accent);
+}
+
+@media (max-width: 760px) {
+    body.overview-page.brand-page .brand-hero {
+        grid-template-columns: 1fr;
+    }
+
+    body.overview-page.brand-page .brand-hero h1 {
+        font-size: clamp(3.1rem, 10vw, 5rem);
+    }
+
+    body.overview-page.brand-page .brand-hero .hero-image img {
+        aspect-ratio: 16 / 10;
+    }
+
+    body.overview-page.brand-page .section-nav {
+        margin-bottom: 34px;
+    }
+
+    body.overview-page.brand-page .innovation-products,
+    body.overview-page.brand-page .import-export,
+    body.overview-page.brand-page .presence {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    body.overview-page.brand-page .innovation-products > article,
+    body.overview-page.brand-page .import-export > article,
+    body.overview-page.brand-page .presence > article,
+    body.overview-page.brand-page #zusammenfassung {
+        padding: 26px;
+    }
+
+    body.overview-page.brand-page .brand-pagination {
+        margin-bottom: 48px;
+    }
+}
+
+@media (max-width: 480px) {
+    body.overview-page.brand-page .brand-hero h1 {
+        font-size: clamp(2.9rem, 12vw, 3.7rem);
+    }
+
+    body.overview-page.brand-page .brand-hero .hero-image img {
+        aspect-ratio: 5 / 4;
+    }
+
+    body.overview-page.brand-page .section-nav {
+        gap: 8px;
+    }
+
+    body.overview-page.brand-page .section-nav a {
+        padding: 8px 12px;
+        font-size: 0.8rem;
+    }
+
+    body.overview-page.brand-page #zeitleiste ol {
+        padding-left: 34px;
+    }
+
+    body.overview-page.brand-page #zeitleiste ol::before {
+        left: 8px;
+    }
+
+    body.overview-page.brand-page #zeitleiste li {
+        padding: 20px 18px;
+    }
+
+    body.overview-page.brand-page #zeitleiste li::before {
+        top: 27px;
+        left: -33px;
+        width: 14px;
+        height: 14px;
+        border-width: 2px;
+    }
+
+    body.overview-page.brand-page #zeitleiste h3 {
+        font-size: 1.03rem;
+    }
+
+    body.overview-page.brand-page #zeitleiste time {
+        padding: 3px 8px;
+        font-size: 0.86rem;
+    }
+
+    body.overview-page.brand-page #zeitleiste li p {
+        font-size: 0.92rem;
+    }
+
+    body.overview-page.brand-page #zeitleiste .timeline-toggle {
+        gap: 7px;
+    }
+
+    body.overview-page.brand-page .innovation-products > article,
+    body.overview-page.brand-page .import-export > article,
+    body.overview-page.brand-page .presence > article,
+    body.overview-page.brand-page #zusammenfassung {
+        padding: 22px;
+    }
+
+    body.overview-page.brand-page #quellen li {
+        padding: 18px 20px;
+    }
+
+    body.overview-page.brand-page .brand-pagination {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+}

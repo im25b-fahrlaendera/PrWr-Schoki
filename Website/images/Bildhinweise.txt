@@ -1,0 +1,39 @@
+Bildhinweise für die Website
+
+schokolade-stillleben.png und projekt-arbeitstisch.png wurden als neue
+Symbolbilder mit der integrierten Bilderstellung erzeugt. Sie zeigen weder
+offizielle Markenprodukte noch die tatsächlichen Projektmitglieder.
+Die Bilddateien liegen lokal in Website/images/; externe Bilddienste sind
+für die Darstellung der Seiten nicht erforderlich.
+
+Verwendete Bildbeschreibungen (Prompts)
+
+1. schokolade-stillleben.png
+Use case: photorealistic-natural. Asset type: wide editorial hero photograph
+for a German-language Swiss chocolate history school website. Create a
+beautiful premium editorial still life of artisan milk chocolate and dark
+chocolate: irregular chocolate squares, a few unbranded triangular chocolate
+pieces, cocoa beans and a small number of almonds on a warm light beige
+stone tabletop. Rich cocoa brown, caramel and ivory palette, soft natural
+side lighting, real subtle textures, welcoming rather than luxurious
+advertising. Landscape 3:2 composition with the chocolate clustered in the
+lower right and center, enough calm beige negative space at the upper left.
+Shot from slightly above, restrained elegant food photography. No packaging,
+no brand logos, no letters or words, no watermark. This is an illustrative
+photo, no claim to show actual branded products.
+
+2. projekt-arbeitstisch.png
+Use case: photorealistic-natural. Asset type: landscape editorial header
+photograph for the contributors page of a Swiss chocolate history school
+project. A warm, authentic collaborative research and chocolate tasting
+tabletop, viewed from above at a slight angle: three places around a light
+oak table, each with a simple open blank notebook and pencil, a small white
+ceramic dish with milk and dark chocolate pieces, a few scattered cocoa
+beans, one neat laptop edge without screen content. The scene suggests
+three students working together without showing any people, faces or hands.
+Ivory paper, honey-colored oak, cocoa brown, muted burgundy accent. Soft
+daylight from a window, honest natural textures, cohesive with premium but
+welcoming chocolate still life photography. Landscape 3:2 composition,
+visually balanced, generous breathing room, no readable text, no invented
+writing, no logos or watermark. A symbolic project-work scene, not a
+documentary image of the named contributors.
