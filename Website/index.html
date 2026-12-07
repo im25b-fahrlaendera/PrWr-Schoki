@@ -4,71 +4,132 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Home | Schweizer Schokolade im Vergleich</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="site-pages.css">
 </head>
-<body>
-    <header>
-        <p>Schweizer Schokolade im Vergleich</p>
-        <nav aria-label="Hauptnavigation">
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="Information/lindt.html">Lindt</a></li>
-                <li><a href="Information/toblerone.html">Toblerone</a></li>
-                <li><a href="Information/cailler.html">Cailler</a></li>
-                <li><a href="compare.html">Vergleich</a></li>
-                <li><a href="mitwirkende.html">Mitwirkende</a></li>
-            </ul>
-        </nav>
+<body class="overview-page home-page">
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="site-brand"><a href="index.html">Schweizer Schokolade<br>im Vergleich</a></p>
+            <nav aria-label="Hauptnavigation">
+                <ul>
+                    <li><a href="index.html" aria-current="page">Home</a></li>
+                    <li><a href="Information/lindt.html">Lindt</a></li>
+                    <li><a href="Information/toblerone.html">Toblerone</a></li>
+                    <li><a href="Information/cailler.html">Cailler</a></li>
+                    <li><a href="compare.html">Vergleich</a></li>
+                    <li><a href="mitwirkende.html">Mitwirkende</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
     <main id="inhalt">
-        <h1>Lindt, Toblerone und Cailler im Vergleich</h1>
-        <section id="ueberblick" aria-labelledby="ueberblick-titel">
-            <h2 id="ueberblick-titel">Drei Marken, drei Entwicklungsgeschichten</h2>
+        <section class="hero home-hero" aria-labelledby="seiten-titel">
+            <div class="hero-copy">
+                <p class="eyebrow">Ein Schulprojekt über Schweizer Schokolade</p>
+                <h1 id="seiten-titel">Lindt, Toblerone und Cailler im Vergleich</h1>
+                <p class="hero-intro">Entdecke die Menschen, Ideen und Meilensteine hinter drei bekannten Schweizer Schokoladenmarken.</p>
+                <div class="hero-actions">
+                    <a class="button-primary" href="#marken">Die drei Marken entdecken</a>
+                    <a class="button-secondary" href="#markenvergleich">Direkt zum Vergleich</a>
+                </div>
+            </div>
+            <figure class="hero-image">
+                <img src="images/schokolade-stillleben.png" width="1536" height="1024" alt="Milch- und dunkle Schokoladenstücke mit Kakaobohnen und Mandeln auf hellem Stein." decoding="async">
+                <figcaption class="image-caption">Von der Kakaobohne zur Schokolade. Symbolbild.</figcaption>
+            </figure>
+        </section>
+        <section class="content-section overview-section" id="ueberblick" aria-labelledby="ueberblick-titel">
+            <div class="section-heading">
+                <p class="eyebrow">Worum es geht</p>
+                <h2 id="ueberblick-titel">Drei Marken, drei Entwicklungsgeschichten</h2>
+            </div>
             <p>Wie entwickeln sich Schokoladenmarken? Diese Webpage vergleicht Lindt, Toblerone und Cailler anhand ihrer Geschichte. Im Mittelpunkt stehen die Anfänge, Veränderungen der Herstellung, neue Produkte und die Entwicklung der Unternehmen.</p>
             <p>Jede Markenseite enthält eine Einleitung, eine chronologische Zeitleiste und einen zusammenfassenden Text. So lassen sich Gemeinsamkeiten und Unterschiede Schritt für Schritt entdecken.</p>
         </section>
-        <section id="markenvergleich" aria-labelledby="markenvergleich-titel">
-            <h2 id="markenvergleich-titel">Historische Ausgangspunkte im Vergleich</h2>
-            <table>
-                <caption>Ausgewählte Anfänge und Meilensteine der drei Marken</caption>
-                <thead>
-                    <tr>
-                        <th scope="col">Marke</th>
-                        <th scope="col">Historischer Ausgangspunkt</th>
-                        <th scope="col">Ein prägender Meilenstein</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <th scope="row"><a href="Information/lindt.html">Lindt</a></th>
-                        <td><time datetime="1845">1845</time>: David Sprüngli und sein Sohn Rudolf stellen in Zürich Tafelschokolade her.</td>
-                        <td><time datetime="1879">1879</time>: Rodolphe Lindt entwickelt in Bern das Conchierverfahren.</td>
-                    </tr>
-                    <tr>
-                        <th scope="row"><a href="Information/toblerone.html">Toblerone</a></th>
-                        <td><time datetime="1908">1908</time>: Theodor Tobler und Emil Baumann entwickeln Toblerone.</td>
-                        <td><time datetime="1970">1970</time>: Das Matterhorn erscheint auf den Kopfseiten der Verpackung.</td>
-                    </tr>
-                    <tr>
-                        <th scope="row"><a href="Information/cailler.html">Cailler</a></th>
-                        <td><time datetime="1819">1819</time>: Erste Verkäufe von Cailler-Schokolade sind dokumentiert.</td>
-                        <td><time datetime="1898">1898</time>: Die neue Fabrik in Broc öffnet.</td>
-                    </tr>
-                </tbody>
-            </table>
-            <p>Die Ausgangspunkte bezeichnen unterschiedliche Schritte: frühe Schokoladenherstellung, dokumentierte Verkäufe oder die Entwicklung eines Produkts. Die Jahreszahlen sind deshalb keine einheitlich definierten Gründungsdaten.</p>
-            <p>Die Belege stehen auf den Markenseiten unter <a href="Information/lindt.html#quellen">Quellen zu Lindt</a>, <a href="Information/toblerone.html#quellen">Quellen zu Toblerone</a> und <a href="Information/cailler.html#quellen">Quellen zu Cailler</a>.</p>
+        <section id="marken" class="content-section" aria-labelledby="marken-titel">
+            <div class="section-heading">
+                <p class="eyebrow">Schweizer Schokoladengeschichte</p>
+                <h2 id="marken-titel">Drei Marken. Drei Geschichten.</h2>
+            </div>
+            <div class="brand-grid">
+                <a class="brand-card brand-lindt" href="Information/lindt.html">
+                    <span class="brand-index">01</span>
+                    <span class="brand-mark" aria-hidden="true">L</span>
+                    <h3>Lindt</h3>
+                    <p>Von der Zürcher Konditorei zu neuen Verfahren der Schokoladenherstellung.</p>
+                    <span class="card-link">Geschichte entdecken <span aria-hidden="true">→</span></span>
+                </a>
+                <a class="brand-card brand-toblerone" href="Information/toblerone.html">
+                    <span class="brand-index">02</span>
+                    <span class="brand-mark" aria-hidden="true">T</span>
+                    <h3>Toblerone</h3>
+                    <p>Dreiecke, Honig-Mandel-Nougat und eine Geschichte aus Bern.</p>
+                    <span class="card-link">Geschichte entdecken <span aria-hidden="true">→</span></span>
+                </a>
+                <a class="brand-card brand-cailler" href="Information/cailler.html">
+                    <span class="brand-index">03</span>
+                    <span class="brand-mark" aria-hidden="true">C</span>
+                    <h3>Cailler</h3>
+                    <p>Von frühen Schokoladenverkäufen zur Fabrik in Broc.</p>
+                    <span class="card-link">Geschichte entdecken <span aria-hidden="true">→</span></span>
+                </a>
+            </div>
         </section>
-        <section id="vergleichsfragen" aria-labelledby="vergleichsfragen-titel">
-            <h2 id="vergleichsfragen-titel">Fragen für den Vergleich</h2>
-            <ul>
+        <section class="content-section" id="markenvergleich" aria-labelledby="markenvergleich-titel">
+            <div class="section-heading">
+                <p class="eyebrow">Auf einen Blick</p>
+                <h2 id="markenvergleich-titel">Historische Ausgangspunkte im Vergleich</h2>
+            </div>
+            <div class="table-wrap" role="region" aria-label="Vergleichstabelle der Schokoladenmarken" tabindex="0">
+                <table>
+                    <caption>Ausgewählte Anfänge und Meilensteine der drei Marken</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Marke</th>
+                            <th scope="col">Historischer Ausgangspunkt</th>
+                            <th scope="col">Ein prägender Meilenstein</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row"><a href="Information/lindt.html">Lindt</a></th>
+                            <td><time datetime="1845">1845</time>: David Sprüngli und sein Sohn Rudolf stellen in Zürich Tafelschokolade her.</td>
+                            <td><time datetime="1879">1879</time>: Rodolphe Lindt entwickelt in Bern das Conchierverfahren.</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><a href="Information/toblerone.html">Toblerone</a></th>
+                            <td><time datetime="1908">1908</time>: Theodor Tobler und Emil Baumann entwickeln Toblerone.</td>
+                            <td><time datetime="1970">1970</time>: Das Matterhorn erscheint auf den Kopfseiten der Verpackung.</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><a href="Information/cailler.html">Cailler</a></th>
+                            <td><time datetime="1819">1819</time>: Erste Verkäufe von Cailler-Schokolade sind dokumentiert.</td>
+                            <td><time datetime="1898">1898</time>: Die neue Fabrik in Broc öffnet.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="section-note">Die Ausgangspunkte bezeichnen unterschiedliche Schritte: frühe Schokoladenherstellung, dokumentierte Verkäufe oder die Entwicklung eines Produkts. Die Jahreszahlen sind deshalb keine einheitlich definierten Gründungsdaten.</p>
+            <p class="section-note">Die Belege stehen auf den Markenseiten unter <a href="Information/lindt.html#quellen">Quellen zu Lindt</a>, <a href="Information/toblerone.html#quellen">Quellen zu Toblerone</a> und <a href="Information/cailler.html#quellen">Quellen zu Cailler</a>.</p>
+        </section>
+        <section class="content-section" id="vergleichsfragen" aria-labelledby="vergleichsfragen-titel">
+            <div class="section-heading">
+                <p class="eyebrow">Genauer hinschauen</p>
+                <h2 id="vergleichsfragen-titel">Fragen für den Vergleich</h2>
+            </div>
+            <ul class="question-list">
                 <li>Welche technischen und produktbezogenen Entwicklungen prägen die jeweilige Geschichte?</li>
                 <li>Wie verändern Fabrikstandorte und Zusammenschlüsse die Unternehmen?</li>
                 <li>Welche Rolle spielen Produkte und Verpackungen für die Wiedererkennung einer Marke?</li>
             </ul>
         </section>
     </main>
-    <footer>
-        <p>Ein Schulprojekt über die Geschichte von Lindt, Toblerone und Cailler.</p>
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p>Ein Schulprojekt über die Geschichte von Lindt, Toblerone und Cailler.</p>
+            <a href="#inhalt">Nach oben <span aria-hidden="true">↑</span></a>
+        </div>
     </footer>
 </body>
 </html>

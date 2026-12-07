@@ -1,59 +1,219 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="de-CH">
 <head>
     <meta charset="UTF-8">
-    <title>Lindt</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Lindt | Schweizer Schokolade im Vergleich</title>
     <link rel="stylesheet" href="../style.css">
-    <script src="../Compare.js"></script>
+    <link rel="stylesheet" href="../site-pages.css">
+    <link rel="stylesheet" href="../brand-pages.css">
+    <script src="../timeline.js" defer></script>
 </head>
-<body>
-<header>
-    <p>Schweizer Schokolade im Vergleich</p>
-    <nav aria-label="Hauptnavigation">
-        <ul>
-            <li><a href="../index.html">Home</a></li>
-            <li><a href="Lindt.html">Lindt</a></li>
-            <li><a href="toblerone.html">Toblerone</a></li>
-            <li><a href="cailler.html">Cailler</a></li>
-            <li><a href="../compare.html">Vergleich</a></li>
-            <li><a href="../mitwirkende.html">Mitwirkende</a></li>
-        </ul>
-    </nav>
-</header>
-<main>
-    <h1 class="title">Lindt</h1>
-    <section class="start">
-        <h2>Anfänge von Lindt</h2>
-        <article class="year">
-            <h3>1845</h3>
-            <span>David Sprüngli-Schwarz und sein Sohn Rudolf Sprüngli-Ammann eröffnen eine kleine Konditorei in der Zürcher Altstadt und stellen dort die erste feste Schokoladentafel der Deutschschweiz her.</span>
-        </article>
-        <article class="year">
-            <h3>1847</h3>
-            <span>Aufgrund der hohen Nachfrage eröffnen Vater und Sohn 1847 eine erste Fabrik in Horgen am Zürichsee.</span>
-        </article>
-        <article class="year">
-            <h3>1859</h3>
-            <span>1859 folgt die berühmte Confiserie Sprüngli am Zürcher Paradeplatz.</span>
-        </article>
-        <article class="year">
-            <h3>1879</h3>
-            <span>Der Berner Apothekersohn Rodolphe Lindt tüftelt in seiner eigenen Schokoladenfabrik an einer feineren Textur. Der Legende nach lässt er seine Rührmaschine – die von ihm entwickelte Conche – ein ganzes Wochenende lang ununterbrochen laufen. Am Montag entdeckt er eine samtige, glänzende Schokoladenmasse mit feinem Schmelz, die die Schokoladenwelt revolutioniert.</span>
-        </article>
-        <article class="year">
-            <h3>1892</h3>
-            <span>Rudolf Sprüngli-Ammann teilt das Familienunternehmen unter seinen Söhnen auf: Der jüngere Sohn erhält die Konditoreien am Paradeplatz (heute Confiserie Sprüngli), der ältere Sohn Johann Rudolf übernimmt die Schokoladenfabrikation.</span>
-        </article>
-        <article class="year">
-            <h3>1899</h3>
-            <span>Johann Rudolf Sprüngli baut eine moderne Fabrik in Kilchberg bei Zürich, während Rodolphe Lindt in Bern an seine Kapazitätsgrenzen stößt. Sprüngli kauft Lindts Fabrik, dessen Geheimrezept und die Markenrechte für 1,5 Millionen Goldfranken. Es entsteht die „Aktiengesellschaft Vereinigte Berner & Zürcher Chocoladenfabriken Lindt & Sprüngli“ – im selben Jahr erscheinen auch die ersten hauchdünnen EXCELLENCE-Tafeln.</span>
-        </article>
-        <article class="year">
-            <h3>1930</h3>
-            <span>Das Unternehmen nimmt seinen bis heute gültigen Namen Chocoladefabriken Lindt & Sprüngli AG an.</span>
-        </article>
+<body class="overview-page brand-page brand-lindt-page">
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="site-brand"><a href="../index.html">Schweizer Schokolade<br>im Vergleich</a></p>
+            <nav aria-label="Hauptnavigation">
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="lindt.html" aria-current="page">Lindt</a></li>
+                    <li><a href="toblerone.html">Toblerone</a></li>
+                    <li><a href="cailler.html">Cailler</a></li>
+                    <li><a href="../compare.html">Vergleich</a></li>
+                    <li><a href="../mitwirkende.html">Mitwirkende</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+<main id="inhalt">
+        <section class="hero brand-hero" aria-labelledby="seiten-titel">
+            <div class="hero-copy">
+                <p class="eyebrow">Schweizer Schokoladengeschichte</p>
+                <h1 class="title" id="seiten-titel">Lindt</h1>
+                <p class="hero-intro">Von den Anfängen in Zürich bis zur Entwicklung einer weltweit bekannten Schokoladenmarke.</p>
+                <div class="hero-actions">
+                    <a class="button-primary" href="#zeitleiste">Die Zeitleiste entdecken</a>
+                    <a class="button-secondary" href="#quellen">Zu den Quellen</a>
+                </div>
+            </div>
+            <figure class="hero-image">
+                <img src="../images/schokolade-stillleben.png" width="1536" height="1024" alt="Schokoladenstücke mit Kakaobohnen und Mandeln auf hellem Stein." decoding="async">
+                <figcaption class="image-caption">Schokolade und Kakao als Symbolbild.</figcaption>
+            </figure>
+        </section>
+        <nav class="section-nav" aria-label="Abschnitte auf dieser Seite">
+            <a href="#zeitleiste">Zeitleiste</a>
+            <a href="#innovation-produkte">Innovation &amp; Produkte</a>
+            <a href="#lieferkette">Lieferkette</a>
+            <a href="#marktpraesenz">Marktpräsenz</a>
+            <a href="#quellen">Quellen</a>
+        </nav>
+    <section id="zeitleiste" class="start content-section" aria-labelledby="zeitleiste-titel">
+        <h2 id="zeitleiste-titel">Anfänge von Lindt – Geschichte bis 2026</h2>
+        <ol aria-label="Chronologische Meilensteine von Lindt">
+            <li id="ereignis-1845" class="year">
+                <h3><time datetime="1845">1845</time> – Erste Schokoladentafel der Deutschschweiz</h3>
+                <p>David Sprüngli-Schwarz und sein Sohn Rudolf Sprüngli-Ammann eröffnen eine kleine Konditorei in der Zürcher Altstadt und stellen dort die erste feste Schokoladentafel der Deutschschweiz her.</p>
+                <div class="timeline-extra" id="ereignis-1845-details">
+                    <div class="timeline-extra-inner">
+                        <!-- Hier kannst du deinen eigenen Text ergänzen oder weitere Absätze einfügen. -->
+                        <p>Hier kommt dein eigener Zusatztext zu 1845 hin.</p>
+                    </div>
+                </div>
+            </li>
+            <li id="ereignis-1847" class="year">
+                <h3><time datetime="1847">1847</time> – Erste Fabrik in Horgen</h3>
+                <p>Aufgrund der hohen Nachfrage eröffnen Vater und Sohn 1847 eine erste Fabrik in Horgen am Zürichsee.</p>
+                <div class="timeline-extra" id="ereignis-1847-details">
+                    <div class="timeline-extra-inner">
+                        <!-- Hier kannst du deinen eigenen Text ergänzen oder weitere Absätze einfügen. -->
+                        <p>Hier kommt dein eigener Zusatztext zu 1847 hin.</p>
+                    </div>
+                </div>
+            </li>
+            <li id="ereignis-1859" class="year">
+                <h3><time datetime="1859">1859</time> – Confiserie am Paradeplatz</h3>
+                <p>1859 folgt die berühmte Confiserie Sprüngli am Zürcher Paradeplatz.</p>
+                <div class="timeline-extra" id="ereignis-1859-details">
+                    <div class="timeline-extra-inner">
+                        <!-- Hier kannst du deinen eigenen Text ergänzen oder weitere Absätze einfügen. -->
+                        <p>Hier kommt dein eigener Zusatztext zu 1859 hin.</p>
+                    </div>
+                </div>
+            </li>
+            <li id="ereignis-1879" class="year">
+                <h3><time datetime="1879">1879</time> – Erfindung der Conche</h3>
+                <p>Der Berner Apothekersohn Rodolphe Lindt tüftelt in seiner eigenen Schokoladenfabrik an einer feineren Textur. Der Legende nach lässt er seine Rührmaschine – die von ihm entwickelte Conche – ein ganzes Wochenende lang ununterbrochen laufen. Am Montag entdeckt er eine samtige, glänzende Schokoladenmasse mit feinem Schmelz, die die Schokoladenwelt revolutioniert.</p>
+                <div class="timeline-extra" id="ereignis-1879-details">
+                    <div class="timeline-extra-inner">
+                        <!-- Hier kannst du deinen eigenen Text ergänzen oder weitere Absätze einfügen. -->
+                        <p>Hier kommt dein eigener Zusatztext zu 1879 hin.</p>
+                    </div>
+                </div>
+            </li>
+            <li id="ereignis-1892" class="year">
+                <h3><time datetime="1892">1892</time> – Aufteilung des Familienunternehmens</h3>
+                <p>Rudolf Sprüngli-Ammann teilt das Familienunternehmen unter seinen Söhnen auf: Der jüngere Sohn erhält die Konditoreien am Paradeplatz (heute Confiserie Sprüngli), der ältere Sohn Johann Rudolf übernimmt die Schokoladenfabrikation.</p>
+                <div class="timeline-extra" id="ereignis-1892-details">
+                    <div class="timeline-extra-inner">
+                        <!-- Hier kannst du deinen eigenen Text ergänzen oder weitere Absätze einfügen. -->
+                        <p>Hier kommt dein eigener Zusatztext zu 1892 hin.</p>
+                    </div>
+                </div>
+            </li>
+            <li id="ereignis-1899" class="year">
+                <h3><time datetime="1899">1899</time> – Zusammenschluss von Lindt und Sprüngli</h3>
+                <p>Johann Rudolf Sprüngli baut eine moderne Fabrik in Kilchberg bei Zürich, während Rodolphe Lindt in Bern an seine Kapazitätsgrenzen stößt. Sprüngli kauft Lindts Fabrik, dessen Geheimrezept und die Markenrechte für 1,5 Millionen Goldfranken. Es entsteht die „Aktiengesellschaft Vereinigte Berner & Zürcher Chocoladenfabriken Lindt & Sprüngli“ – im selben Jahr erscheinen auch die ersten hauchdünnen EXCELLENCE-Tafeln.</p>
+                <div class="timeline-extra" id="ereignis-1899-details">
+                    <div class="timeline-extra-inner">
+                        <!-- Hier kannst du deinen eigenen Text ergänzen oder weitere Absätze einfügen. -->
+                        <p>Hier kommt dein eigener Zusatztext zu 1899 hin.</p>
+                    </div>
+                </div>
+            </li>
+            <li id="ereignis-1930" class="year">
+                <h3><time datetime="1930">1930</time> – Der heutige Firmenname</h3>
+                <p>Das Unternehmen nimmt seinen bis heute gültigen Namen Chocoladefabriken Lindt & Sprüngli AG an.</p>
+                <div class="timeline-extra" id="ereignis-1930-details">
+                    <div class="timeline-extra-inner">
+                        <!-- Hier kannst du deinen eigenen Text ergänzen oder weitere Absätze einfügen. -->
+                        <p>Hier kommt dein eigener Zusatztext zu 1930 hin.</p>
+                    </div>
+                </div>
+            </li>
+            <li id="ereignis-1949" class="year">
+                <h3><time datetime="1949">1949</time> – LINDOR entsteht</h3>
+                <p>Lindt bringt LINDOR zunächst als Schokoladentafel mit einer zartschmelzenden Füllung auf den Markt. <a href="#quelle-lindt-geschichte">Quelle</a>.</p>
+                <div class="timeline-extra" id="ereignis-1949-details">
+                    <div class="timeline-extra-inner">
+                        <!-- Hier kannst du deinen eigenen Text ergänzen oder weitere Absätze einfügen. -->
+                        <p>Hier kommt dein eigener Zusatztext zu 1949 hin.</p>
+                    </div>
+                </div>
+            </li>
+            <li id="ereignis-1952" class="year">
+                <h3><time datetime="1952">1952</time> – Der Lindt Goldhase</h3>
+                <p>Der Lindt Goldhase wird erstmals verkauft und entwickelt sich später zu einem bekannten Osterprodukt der Marke. <a href="#quelle-lindt-geschichte">Quelle</a>.</p>
+                <div class="timeline-extra" id="ereignis-1952-details">
+                    <div class="timeline-extra-inner">
+                        <!-- Hier kannst du deinen eigenen Text ergänzen oder weitere Absätze einfügen. -->
+                        <p>Hier kommt dein eigener Zusatztext zu 1952 hin.</p>
+                    </div>
+                </div>
+            </li>
+            <li id="ereignis-1986" class="year">
+                <h3><time datetime="1986">1986</time> – Börsengang in der Schweiz</h3>
+                <p>Lindt &amp; Sprüngli wird erstmals an der Schweizer Börse kotiert. <a href="#quelle-lindt-geschichte">Quelle</a>.</p>
+                <div class="timeline-extra" id="ereignis-1986-details">
+                    <div class="timeline-extra-inner">
+                        <!-- Hier kannst du deinen eigenen Text ergänzen oder weitere Absätze einfügen. -->
+                        <p>Hier kommt dein eigener Zusatztext zu 1986 hin.</p>
+                    </div>
+                </div>
+            </li>
+            <li id="ereignis-1998" class="year">
+                <h3><time datetime="1998">1998</time> – Übernahme von Ghirardelli</h3>
+                <p>Mit dem Kauf des US-Schokoladenherstellers Ghirardelli baut Lindt &amp; Sprüngli seine Präsenz in Nordamerika aus. <a href="#quelle-lindt-geschichte">Quelle</a>.</p>
+                <div class="timeline-extra" id="ereignis-1998-details">
+                    <div class="timeline-extra-inner">
+                        <!-- Hier kannst du deinen eigenen Text ergänzen oder weitere Absätze einfügen. -->
+                        <p>Hier kommt dein eigener Zusatztext zu 1998 hin.</p>
+                    </div>
+                </div>
+            </li>
+            <li id="ereignis-2008" class="year">
+                <h3><time datetime="2008">2008</time> – Start des Farming Program</h3>
+                <p>Das Lindt &amp; Sprüngli Farming Program startet. Es soll die Lebensbedingungen von Kakaobauern verbessern und einen umweltschonenderen Kakaoanbau fördern. <a href="#quelle-lindt-geschichte">Quelle</a>.</p>
+                <div class="timeline-extra" id="ereignis-2008-details">
+                    <div class="timeline-extra-inner">
+                        <!-- Hier kannst du deinen eigenen Text ergänzen oder weitere Absätze einfügen. -->
+                        <p>Hier kommt dein eigener Zusatztext zu 2008 hin.</p>
+                    </div>
+                </div>
+            </li>
+            <li id="ereignis-2014" class="year">
+                <h3><time datetime="2014">2014</time> – Übernahme von Russell Stover</h3>
+                <p>Lindt &amp; Sprüngli übernimmt den US-Schokoladenhersteller Russell Stover und erweitert damit sein Markenangebot auf dem nordamerikanischen Markt. <a href="#quelle-lindt-geschichte">Quelle</a>.</p>
+                <div class="timeline-extra" id="ereignis-2014-details">
+                    <div class="timeline-extra-inner">
+                        <!-- Hier kannst du deinen eigenen Text ergänzen oder weitere Absätze einfügen. -->
+                        <p>Hier kommt dein eigener Zusatztext zu 2014 hin.</p>
+                    </div>
+                </div>
+            </li>
+            <li id="ereignis-2020" class="year">
+                <h3><time datetime="2020">2020</time> – Lindt Home of Chocolate in Kilchberg</h3>
+                <p>Im September eröffnet das Lindt Home of Chocolate in Kilchberg. Das Zentrum verbindet ein interaktives Schokoladenmuseum mit Forschung und Schauproduktion. <a href="#quelle-lindt-home">Quelle</a>.</p>
+                <div class="timeline-extra" id="ereignis-2020-details">
+                    <div class="timeline-extra-inner">
+                        <!-- Hier kannst du deinen eigenen Text ergänzen oder weitere Absätze einfügen. -->
+                        <p>Hier kommt dein eigener Zusatztext zu 2020 hin.</p>
+                    </div>
+                </div>
+            </li>
+            <li id="ereignis-2025" class="year">
+                <h3><time datetime="2025">2025</time> – 180 Jahre Lindt &amp; Sprüngli</h3>
+                <p>Lindt &amp; Sprüngli feiert sein 180-jähriges Bestehen. Die Unternehmensgeschichte reicht bis zur Schokoladenherstellung der Familie Sprüngli im Jahr 1845 zurück. <a href="#quelle-lindt-jubilaeum">Quelle</a>.</p>
+                <div class="timeline-extra" id="ereignis-2025-details">
+                    <div class="timeline-extra-inner">
+                        <!-- Hier kannst du deinen eigenen Text ergänzen oder weitere Absätze einfügen. -->
+                        <p>Hier kommt dein eigener Zusatztext zu 2025 hin.</p>
+                    </div>
+                </div>
+            </li>
+            <li id="ereignis-2026" class="year">
+                <h3><time datetime="2026">2026</time> – Lindt Chocolate Experience in Luzern</h3>
+                <p>Lindt eröffnet in der Luzerner Altstadt die Lindt Chocolate Experience. Die interaktive Erlebniswelt vermittelt Wissen über Kakao, die Unternehmensgeschichte und die Schokoladenherstellung und ergänzt den Lindt Flagship Store. <a href="#quelle-lindt-luzern">Quelle</a>.</p>
+                <div class="timeline-extra" id="ereignis-2026-details">
+                    <div class="timeline-extra-inner">
+                        <!-- Hier kannst du deinen eigenen Text ergänzen oder weitere Absätze einfügen. -->
+                        <p>Hier kommt dein eigener Zusatztext zu 2026 hin.</p>
+                    </div>
+                </div>
+            </li>
+        </ol>
     </section>
-    <section class="innovation-products">
+    <section class="innovation-products content-section" id="innovation-produkte">
         <article class="innovation">
             <h2>Innovation</h2>
             <span>
@@ -69,18 +229,18 @@
             <span>Die bekanntesten Bestseller von Lindt sind die Lindor-Kugeln (über eine Milliarde Stück jährlich, davon mehr als die Hälfte die klassische Milch-Sorte) mit ihrer knackigen Schale und schmelzenden Füllung sowie die hauchdünnen Exellence-Tafeln, die durch ihre Form Aromen – besonders bei hochprozentigen Edelbitter- und Gewürzsorten – optimal entfalten.</span>
         </article>
     </section>
-    <section class="import-export">
-        <h2>Lieferanten</h2>
+    <section class="import-export content-section" id="lieferkette">
+        <h2 id="lieferkette-titel">Lieferanten</h2>
         <article class="transporters">
-            Statt anonymer Börsenkäufe setzt Lindt auf langfristige Direktverträge mit geprüften Lieferanten, die strenge Qualitäts- und Nachhaltigkeitsstandards erfüllen müssen. Nach der ersten Aufbereitung im Ursprungsland werden die Rohstoffe per Containerschiff zu europäischen Häfen und weiter per Lkw oder Zug in die Zentrallager transportiert, wo jede Lieferung im Labor genau geprüft wird.
+            <p>Statt anonymer Börsenkäufe setzt Lindt auf langfristige Direktverträge mit geprüften Lieferanten, die strenge Qualitäts- und Nachhaltigkeitsstandards erfüllen müssen. Nach der ersten Aufbereitung im Ursprungsland werden die Rohstoffe per Containerschiff zu europäischen Häfen und weiter per Lkw oder Zug in die Zentrallager transportiert, wo jede Lieferung im Labor genau geprüft wird.</p>
         </article>
         <article class="farmes">
             <h2>Anschaffung Zutaten</h2>
             <span>Der Kakao von Lindt stammt von über 100.000 Kleinbauernfamilien aus sieben tropischen Ländern (vor allem Ghana und der Elfenbeinküste), die durch das Farming Program und die Rainforest Alliance gezielt gefördert und geschult werden. In der Produktion setzt Lindt fast vollständig auf das Bean-to-Bar-Prinzip: In zwölf eigenen Fabriken in Europa und den USA übernehmen über 15.000 Mitarbeitende und speziell ausgebildete Maîtres Chocolatiers die gesamte Herstellung – vom Rösten der Bohnen bis zur fertigen Tafel.</span>
         </article>
     </section>
-    <section class="presence">
-        <h2>Marktpräsenz</h2>
+    <section class="presence content-section" id="marktpraesenz">
+        <h2 id="marktpraesenz-titel">Marktpräsenz</h2>
         <article class="customers">
             <h3>Kundenbild</h3>
             <span>Lindt positioniert sich als „erschwinglicher Luxus“ und setzt stark auf emotionale Bindung sowie Vertrauen. Während die Werbung durch die Maîtres Chocolatiers handwerkliche Perfektion vermittelt, schafft das Unternehmen durch über 500 eigene Boutiquen, Outlets und das interaktive Lindt Home of Chocolate in Kilchberg direkte Berührungspunkte. Abgerundet wird die Kundenbindung durch digitale Kanäle, exklusive Club-Programme und saisonale Geschenkartikel für Anlässe wie Weihnachten und Ostern.</span>
@@ -94,8 +254,33 @@
             </span>
         </article>
     </section>
-</main>
-<footer>
-</footer>
+    <section id="quellen" aria-labelledby="quellen-titel" class="content-section">
+        <h2 id="quellen-titel">Quellen zu den ergänzten Einträgen</h2>
+        <ul>
+            <li id="quelle-lindt-geschichte">
+                <a href="https://www.lindt-spruengli.com/company/history/">Lindt &amp; Sprüngli: Unternehmensgeschichte</a>. Belege für 1949, 1952, 1986, 1998, 2008 und 2014.
+            </li>
+            <li id="quelle-lindt-home">
+                <a href="https://www.lindt-home-of-chocolate.com/en/press/lindt-home-of-chocolate-grand-opening/">Lindt Home of Chocolate: Eröffnung im September 2020</a>. Medienmitteilung vom 10. September 2020.
+            </li>
+            <li id="quelle-lindt-jubilaeum">
+                <a href="https://www.lindt-spruengli.com/investors/integrated-annual-report-2025">Lindt &amp; Sprüngli: Geschäftsbericht 2025</a>. Beleg für das 180-jährige Bestehen.
+            </li>
+            <li id="quelle-lindt-luzern">
+                <a href="https://www.lindt-spruengli.com/media/press-releases-news/manually-entered-articles/neue-lindt-chocolate-experience-beim-falkenplatz-im-herzen-von-luzern/">Lindt &amp; Sprüngli: Neue Lindt Chocolate Experience in Luzern</a>. Medienmitteilung vom 8. September 2026.
+            </li>
+        </ul>
+    </section>
+        <nav class="brand-pagination" aria-label="Weitere Schokoladenmarken">
+            <a class="button-secondary" href="toblerone.html">Toblerone entdecken <span aria-hidden="true">→</span></a>
+            <a class="button-secondary" href="cailler.html">Cailler entdecken <span aria-hidden="true">→</span></a>
+        </nav>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p>Ein Schulprojekt über die Geschichte von Lindt, Toblerone und Cailler.</p>
+            <a href="#inhalt">Nach oben <span aria-hidden="true">↑</span></a>
+        </div>
+    </footer>
 </body>
 </html>
