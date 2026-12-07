@@ -1,18 +1,20 @@
 const selection = document.getElementById("selection");
-const compare_cailler = document.getElementById("compare-cailler");
-const compare_lindt = document.getElementById("compare-lindt");
-const compare_toblerone = document.getElementById("compare-toblerone");
+const compare_cailler = document.querySelector("#compare-cailler p");
+const compare_lindt = document.querySelector("#compare-lindt p");
+const compare_toblerone = document.querySelector("#compare-toblerone p");
 
 // 1. Variable definieren, in der wir die API-Daten speichern
 let companyData = [];
 
 // 2. Daten von der api.php abrufen, sobald die Seite lädt
+selection.disabled = true;
 fetch('api.php')
     .then(response => response.json())
     .then(result => {
         if (result.success) {
             // Hier speichern wir das 'data'-Array aus deiner API in unserer Variable
             companyData = result.data;
+            selection.disabled = false;
         } else {
             console.error("API-Fehler:", result.message);
         }
@@ -46,6 +48,6 @@ selection.addEventListener("change", (e) => {
             compare_cailler.textContent = "";
             compare_lindt.textContent = "";
             compare_toblerone.textContent = "";
-            break;
+            break
     }
 });
