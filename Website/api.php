@@ -7,7 +7,7 @@ require_once 'config.php';
 
 try {
     // SQL-Abfrage ausführen (Ersetze 'deine_tabelle' durch deinen Tabellennamen)
-    $stmt = $pdo->query("SELECT id, name, history, innovation, product, transport, frames, presence, marketing FROM Companies");
+    $stmt = $pdo->query("SELECT id, name, history, innovation, product, transport, farmes, presence, marketing FROM Companies");
 
     // Alle Ergebnisse als assoziatives Array abrufen
     $daten = $stmt->fetchAll(PDO::FETCH_ASSOC);
