@@ -205,8 +205,8 @@ main {
 
 /* ===== 2. site-pages.css ===== */
 
-/* Gemeinsames Grunddesign für Home, Mitwirkende und die drei Firmenseiten.
-   Die Klasse overview-page aktiviert diese Gestaltung. */
+/* Gemeinsames Grunddesign für alle Seiten.
+   Alle Seiten verwenden denselben Header und dieselbe Navigation. */
 
 body {
     --page-cream: #f8f3eb;
@@ -303,6 +303,8 @@ body .header-inner {
 }
 
 body .site-brand {
+    flex: 0 0 240px;
+    min-width: 0;
     max-width: 270px;
     font-family: Georgia, 'Times New Roman', serif;
     font-size: 1.22rem;
@@ -312,6 +314,10 @@ body .site-brand {
 body .site-brand a {
     color: var(--page-cocoa);
     text-decoration: none;
+}
+
+body .header-inner > nav {
+    min-width: 0;
 }
 
 body header nav ul {
@@ -325,13 +331,22 @@ body header nav ul {
     list-style: none;
 }
 
+body header nav li {
+    margin: 0;
+    padding: 0;
+}
+
 body header nav a {
-    display: block;
+    display: flex;
+    align-items: center;
+    min-height: 44px;
     padding: 8px 12px;
     border-radius: 6px;
     color: var(--page-muted);
     font-size: 0.9rem;
     font-weight: 600;
+    line-height: 1.4;
+    white-space: nowrap;
     text-decoration: none;
     transition: background-color 160ms ease, color 160ms ease;
 }
@@ -707,10 +722,6 @@ body .footer-inner a {
 }
 
 @media (max-width: 960px) {
-    body .header-inner {
-        align-items: flex-start;
-    }
-
     body .site-brand {
         flex: 0 0 210px;
     }
@@ -733,6 +744,7 @@ body .footer-inner a {
     }
 
     body .header-inner {
+        align-items: flex-start;
         flex-direction: column;
         gap: 18px;
         padding: 20px 0;
@@ -741,6 +753,10 @@ body .footer-inner a {
     body .site-brand {
         flex: none;
         max-width: 290px;
+    }
+
+    body .header-inner > nav {
+        width: 100%;
     }
 
     body header nav ul {
@@ -1389,23 +1405,7 @@ body .comparison-card p {
 
 /* ===== 5. Einfaches HTML und Disclaimer ===== */
 
-/* Grundlayout funktioniert auch bei einem einfachen body/header ohne Zusatzklassen. */
-body > header > p {
-    width: min(1160px, calc(100% - 40px));
-    max-width: 1160px;
-    margin: 0 auto;
-    padding-top: 22px;
-    font-family: Georgia, 'Times New Roman', serif;
-    font-size: 1.22rem;
-    line-height: 1.25;
-}
-
-body > header > nav {
-    width: min(1160px, calc(100% - 40px));
-    margin: 0 auto;
-    padding: 14px 0 22px;
-}
-
+/* Ergänzungen für einfache Inhalte und den Disclaimer. */
 body > footer > p {
     width: min(1160px, calc(100% - 40px));
     margin: 0 auto;
