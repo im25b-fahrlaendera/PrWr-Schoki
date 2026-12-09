@@ -25,9 +25,9 @@ selection.addEventListener("change", (e) => {
     const selectedColumn = e.target.value;
 
     // Die Datensätze für ID 1 (Cailler), 2 (Lindt) und 3 (Toblerone) aus deinen API-Daten suchen
-    const cailler = companyData.find(c => c.id == 1);
-    const lindt = companyData.find(c => c.id == 2);
-    const toblerone = companyData.find(c => c.id == 3);
+    const cailler = companyData.find(c => c.id === 1);
+    const lindt = companyData.find(c => c.id === 2);
+    const toblerone = companyData.find(c => c.id === 3);
 
     switch (selectedColumn) {
         case "history":
