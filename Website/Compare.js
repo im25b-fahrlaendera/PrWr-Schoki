@@ -7,14 +7,12 @@ const compare_toblerone = document.querySelector("#compare-toblerone p");
 let companyData = [];
 
 // 2. Daten von der api.php abrufen, sobald die Seite lädt
-selection.disabled = true;
 fetch('api.php')
     .then(response => response.json())
     .then(result => {
         if (result.success) {
             // Hier speichern wir das 'data'-Array aus deiner API in unserer Variable
             companyData = result.data;
-            selection.disabled = false;
         } else {
             console.error("API-Fehler:", result.message);
         }
@@ -25,9 +23,9 @@ selection.addEventListener("change", (e) => {
     const selectedColumn = e.target.value;
 
     // Die Datensätze für ID 1 (Cailler), 2 (Lindt) und 3 (Toblerone) aus deinen API-Daten suchen
-    const cailler = companyData.find(c => c.id === 1);
-    const lindt = companyData.find(c => c.id === 2);
-    const toblerone = companyData.find(c => c.id === 3);
+    const cailler = companyData.find(c => Number(c.id) === 1);
+    const lindt = companyData.find(c => Number(c.id) === 2);
+    const toblerone = companyData.find(c => Number(c.id) === 3);
 
     switch (selectedColumn) {
         case "history":
